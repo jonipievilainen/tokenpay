@@ -1,0 +1,14 @@
+{
+    "name": "tokenpay/app",
+    "version": "1.0.0",
+    "description": "TokenPay - Alipay-inspiroitu token-sovellus",
+    "require": {
+        "php": ">=8.4",
+        "endroid/qr-code": "^5.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "TokenPay\\": "src/"
+        }
+    }
+}

@@ -1,0 +1,32 @@
+# Composer
+/vendor/
+composer.lock
+
+# Data (sensitive / generated)
+/data/
+/data/*.json
+!/data/users.json
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# IDE / editor
+.idea/
+.vscode/
+!.vscode/*.example
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs & temp
+*.log
+/tmp/
+/cache/
+
+# PHP
+*.swp
+*.swo
+*~
